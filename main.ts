@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const tagline =
-  "Each payment counted, each correction public: Nightshift's real x402 agent-payments economy on-chain";
+  "Nightshift counts every real x402 agent payment on-chain, corrections public before you wake.";
 
 // Gate: entry.txt must be 1-100 Unicode code points, non-whitespace,
 // and the tagline must stay under fifteen words (at most 14).
